@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "Weighted routes and algorithm visualisation on editable maps",
-  "author": "Ivan Beneda",
+  "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=pathsmith",
+  "repository": "github:Ivan-Beneda/pathsmith",
   "type": "module",
   "engines": {
     "node": ">=24"
